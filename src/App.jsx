@@ -9,8 +9,8 @@ const App = () => {
   return (
     <>
       <div>{counter}</div>
-      <button onClick={increaseByOne()}>plus</button>
-      <button onClick={resetCouter()}>reset</button>
+      <button onClick={increaseByOne}>plus</button>
+      <button onClick={resetCouter}>reset</button>
     </>
   );
 };
